@@ -1,0 +1,116 @@
+/* Global Colors: Beige–Brown scheme */
+:root {
+    --beige: #f5f5dc;
+    --light-brown: #d2b48c;
+    --dark-brown: #5c4033;
+    --white: #fff;
+  }
+  
+  body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--beige);
+    color: var(--dark-brown);
+  }
+  
+  /* Container */
+  .app-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  
+  /* Header */
+  .app-header {
+    background-color: var(--light-brown);
+    padding: 2rem;
+    text-align: center;
+    color: var(--white);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  }
+  
+  .app-title {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: bold;
+  }
+  
+  .app-subtitle {
+    margin-top: 0.5rem;
+    font-size: 1rem;
+    color: var(--beige);
+  }
+  
+  /* Role Section */
+  .roles-container {
+    flex: 1;
+    padding: 2rem;
+    text-align: center;
+  }
+  
+  .roles-heading {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .roles-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    justify-content: center;
+    align-items: stretch;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  
+  .role-card {
+    background-color: var(--white);
+    border: 1px solid var(--light-brown);
+    border-radius: 12px;
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    transition: transform 0.2s ease-in-out;
+  }
+  
+  .role-card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .role-card h3 {
+    margin-top: 0;
+    color: var(--dark-brown);
+  }
+  
+  .role-card p {
+    font-size: 0.9rem;
+    margin: 1rem 0;
+    color: #444;
+  }
+  
+  /* Buttons */
+  .role-btn {
+    background-color: var(--dark-brown);
+    color: var(--white);
+    border: none;
+    padding: 0.7rem 1.2rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: background-color 0.3s ease;
+  }
+  
+  .role-btn:hover {
+    background-color: #402d26;
+  }
+  
+  /* Footer */
+  .app-footer {
+    background-color: var(--light-brown);
+    color: var(--white);
+    text-align: center;
+    padding: 1rem;
+    margin-top: auto;
+    font-size: 0.85rem;
+  }
+  
